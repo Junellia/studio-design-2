@@ -1,10 +1,11 @@
 <?php require("header.php"); ?> 
 
     <div class="game-header">
-        <video autoplay muted loop playsinline>
-            <source src="./temp/skywalk_video_1.mp4" type="video/mp4">
+        <video controls poster="./images/Explainer_thumbnail.webp">
+            <source src="./video/1080p_Vlog_Preview.mp4" type="video/mp4">
             Your browser does not support HTML5 video.
         </video>
+
     </div>
 
 <main>
@@ -18,5 +19,13 @@
         </div>
     </div>
 </main>
+
+    <div class="game-vlog">
+        <p>Check out the full video here!</p>
+        <video controls poster="./images/Explainer_thumbnail.webp">
+            <source src="./video/1080p_Vlog_lowsetting.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+    </div>
 
 <?php require("footer.php"); ?>
