@@ -87,4 +87,8 @@
         </div>
      </section>
   </main>
+
+
+    <!-- Picture Changes -->
+
 <?php require("footer.php"); ?>
